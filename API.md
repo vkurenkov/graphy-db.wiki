@@ -1,13 +1,15 @@
 # gAPI
+
   * ```AddProperty(label: String, properties: List<Property>, newProperty: Property): propertyId```
-  * UpdateProperty
-  * DeleteProperty
+  * ```UpdateProperty```
+  * ```DeleteProperty```
 ***
-  * CreateNode
-  * DeleteNode
-
+  * ```AddNode```
+  * ```DeleteNode```
 ***
-
+  * ```AddRelationship```
+  * ```UpdateRelationship```
+  * ```DeleteRelationship```
 
 # Database Engine
 # IO / ID control
