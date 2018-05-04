@@ -1,4 +1,5 @@
 String.db block
+
 | used| bits_used| data | padding |
 | ------------- |:-------------:| -----:|
 | 1 bit      | 9 bit | 512 bit | 6 bit|
