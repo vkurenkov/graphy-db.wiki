@@ -29,6 +29,6 @@ Id is block number
   * ```AttachProperty(nodeId, propertyId)```
   * ```DeleteProperty(propertyId)```
   * ```GetProperties(nodeId)```
-  * ```UpdateProperty(propertyId, data)```
+  * ```UpdateProperty(propertyId, property)```
   * ```CreateNode(propertyId, labelId): nodeId```
   * ```DeleteNode(nodeId)```
