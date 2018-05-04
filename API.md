@@ -1,5 +1,5 @@
 # gAPI
-  * AddProperty(label: String, properties: List<Property>, newProperty: Property): propertyId
+  * ```AddProperty(label: String, properties: List<Property>, newProperty: Property): propertyId```
   * UpdateProperty
   * DeleteProperty
 ***
