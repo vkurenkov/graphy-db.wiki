@@ -7,7 +7,15 @@ https://www.tablesgenerator.com/markdown_tables#
 |-------|-----------|----------|---------|
 | 1 bit | 9 bits    | 512 bits | 6 bits  |
 
+**Property_name.db block**
+| used  | bits_used | data     | padding |
+|-------|-----------|----------|---------|
+| 1 bit | 9 bits    | 512 bits | 6 bits  |
+
 **Property.db block**
+| used  | dtype  | padding | name_ref | data    | next_property |
+|-------|--------|---------|----------|---------|---------------|
+| 1 bit | 3 bits | 4 bits  | 32 bits  | 32 bits | 32 bits       |
 
 **Node.db block**
 
