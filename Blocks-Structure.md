@@ -24,6 +24,7 @@ https://www.tablesgenerator.com/markdown_tables#
 | padding| used | next_rel_id | next_prop_id | labels  |
 |-------|---------|-------------|--------------|---------|
 | 7 bits | 1 bit  | 32 bits     | 32 bits      | 32 bits | 
+
 **edge.storage.db**
 
 | used  | padding | first_node | second_node | first_prev_relation | first_next_relation | second_prev_relation | second_next_relation | next_property | label   |
