@@ -35,5 +35,5 @@ https://www.tablesgenerator.com/markdown_tables#
 
 | padding | used  | bits_used | data     |
 |---------|-------|-----------|----------|
-| 6 bits  | 1 bit | 9 bits    | 512 bits |
+| 7 bits  | 1 bit | 8 bits    | 256 bits |
 
