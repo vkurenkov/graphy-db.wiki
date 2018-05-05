@@ -33,7 +33,7 @@ https://www.tablesgenerator.com/markdown_tables#
 
 **label.storage.db**
 
-| used  | bits_used | data     | padding |
-|-------|-----------|----------|---------|
-| 1 bit | 9 bits    | 512 bits | 6 bits  |
+| padding | used  | bits_used | data     |
+|---------|-------|-----------|----------|
+| 6 bits  | 1 bit | 9 bits    | 512 bits |
 
