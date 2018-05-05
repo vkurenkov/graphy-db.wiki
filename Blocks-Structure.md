@@ -1,7 +1,7 @@
 Table generator:
 https://www.tablesgenerator.com/markdown_tables#
 
-**string.storage.db**
+-[]**string.storage.db**
 
 | used  | bits_used | data     | padding |
 |-------|-----------|----------|---------|
@@ -19,7 +19,7 @@ https://www.tablesgenerator.com/markdown_tables#
 |-------|--------|---------|----------|---------|---------------|
 | 1 bit | 3 bits | 4 bits  | 32 bits  | 32 bits | 32 bits       |
 
-**node.storage.db**
+**node.storage.db** 
 
 | padding| used | next_rel_id | next_prop_id | labels  |
 |-------|---------|-------------|--------------|---------|
