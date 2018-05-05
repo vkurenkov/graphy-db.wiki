@@ -21,9 +21,9 @@ https://www.tablesgenerator.com/markdown_tables#
 
 **node.storage.db**
 
-| used  | padding | next_rel_id | next_prop_id | labels  | data    |
+| padding| used | next_rel_id | next_prop_id | labels  | data    |
 |-------|---------|-------------|--------------|---------|---------|
-| 1 bit | 7 bits  | 32 bits     | 32 bits      | 32 bits | 32 bits |
+| 7 bits | 1 bit  | 32 bits     | 32 bits      | 32 bits | 32 bits |
 
 **edge.storage.db**
 
