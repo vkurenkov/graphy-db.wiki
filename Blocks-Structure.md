@@ -1,7 +1,7 @@
 Table generator:
 https://www.tablesgenerator.com/markdown_tables#
 
--[]**string.storage.db**
+- [ ] **string.storage.db**
 
 | used  | bits_used | data     | padding |
 |-------|-----------|----------|---------|
