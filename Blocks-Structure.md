@@ -13,7 +13,7 @@ https://www.tablesgenerator.com/markdown_tables#
 |---------|-------|-----------|----------|
 | 7 bits  | 1 bit | 8 bits    | 256 bits |
 
-- [ ] **property.storage.db** 17 bytes
+- [x] **property.storage.db** 17 bytes
 
 **dtype** int: 0; string: 1; bool: 2; float: 3;
 
@@ -23,10 +23,9 @@ https://www.tablesgenerator.com/markdown_tables#
 
 - [x] **node.storage.db** 13 bytes
 
-| padding| used | next_rel_id | next_prop_id | labels  |
-|-------|---------|-------------|--------------|---------|
-| 7 bits | 1 bit  | 32 bits     | 32 bits      | 32 bits | 
-
+| padding | used  | first_in_rel_id | firtst_out_rel_id | next_prop_id | labels  |
+|---------|-------|-----------------|-------------------|--------------|---------|
+| 7 bits  | 1 bit | 32 bits         | 32 bits           | 32 bits      | 32 bits |
  
 - [x] **edge.storage.db** 33 bytes
 
