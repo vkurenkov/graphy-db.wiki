@@ -17,9 +17,9 @@ https://www.tablesgenerator.com/markdown_tables#
 
 **dtype** int: 0; string: 1; bool: 2; float: 3;
 
-| padding | used  | dtype  | property_name | data    | next_property | node    |
+| padding | dtype | used | property_name | data    | next_property | node    |
 |---------|-------|--------|---------------|---------|---------------|---------|
-| 5 bits  | 1 bit | 2 bits | 32 bits       | 32 bits | 32 bits       | 32 bits |
+| 5 bits  | 2 bits | 2 bits | 32 bits       | 32 bits | 32 bits       | 32 bits |
 
 - [x] **node.storage.db** 13 bytes
 
