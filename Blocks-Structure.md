@@ -1,19 +1,21 @@
 Table generator:
 https://www.tablesgenerator.com/markdown_tables#
 
-- [ ] **string.storage.db**  34 bytes
+- [x] **string.storage.db**  34 bytes
 
 | padding | used  | bits_used | data     |
 |---------|-------|-----------|----------|
 | 7 bits  | 1 bit | 8 bits    | 256 bits |
 
-- [ ] **property_name.storage.db** 34 bytes
+- [x] **property_name.storage.db** 34 bytes
 
 | padding | used  | bits_used | data     |
 |---------|-------|-----------|----------|
 | 7 bits  | 1 bit | 8 bits    | 256 bits |
 
 - [ ] **property.storage.db** 17 bytes
+
+**dtype** int: 0; bool: 1; float: 2; string: 3;
 
 | padding | used  | dtype  | property_name | data    | next_property | node    |
 |---------|-------|--------|---------------|---------|---------------|---------|
