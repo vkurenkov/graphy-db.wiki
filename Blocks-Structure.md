@@ -19,7 +19,7 @@ https://www.tablesgenerator.com/markdown_tables#
 
 | padding | used  | dtype  | property_name | data    | next_property | node    |
 |---------|-------|--------|---------------|---------|---------------|---------|
-| 4 bit   | 1 bit | 3 bits | 32 bits       | 32 bits | 32 bits       | 32 bits |
+| 5 bits  | 1 bit | 2 bits | 32 bits       | 32 bits | 32 bits       | 32 bits |
 
 - [x] **node.storage.db** 13 bytes
 
