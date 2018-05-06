@@ -15,7 +15,7 @@ https://www.tablesgenerator.com/markdown_tables#
 
 - [ ] **property.storage.db** 17 bytes
 
-**dtype** int: 0; bool: 1; float: 2; string: 3;
+**dtype** int: 0; string: 1; bool: 2; float: 3;
 
 | padding | used  | dtype  | property_name | data    | next_property | node    |
 |---------|-------|--------|---------------|---------|---------------|---------|
