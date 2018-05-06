@@ -1,38 +1,38 @@
 Table generator:
 https://www.tablesgenerator.com/markdown_tables#
 
-- [ ] **string.storage.db**
+- [ ] **string.storage.db**  34 bytes
 
-| used  | bits_used | data     | padding |
-|-------|-----------|----------|---------|
-| 1 bit | 9 bits    | 512 bits | 6 bits  |
+| padding | used  | bits_used | data     |
+|---------|-------|-----------|----------|
+| 7 bits  | 1 bit | 8 bits    | 256 bits |
 
-- [ ] **property_name.storage.db**
+- [ ] **property_name.storage.db** 34 bytes
 
-| used  | bits_used | data     | padding |
-|-------|-----------|----------|---------|
-| 1 bit | 9 bits    | 512 bits | 6 bits  |
+| padding | used  | bits_used | data     |
+|---------|-------|-----------|----------|
+| 7 bits  | 1 bit | 8 bits    | 256 bits |
 
-- [ ] **property.storage.db**
+- [ ] **property.storage.db** 17 bytes
 
-| used  | dtype  | padding | name_ref | data    | next_property |
-|-------|--------|---------|----------|---------|---------------|
-| 1 bit | 3 bits | 4 bits  | 32 bits  | 32 bits | 32 bits       |
+| padding | used  | dtype  | property_name | data    | next_property | node    |
+|---------|-------|--------|---------------|---------|---------------|---------|
+| 4 bit   | 1 bit | 3 bits | 32 bits       | 32 bits | 32 bits       | 32 bits |
 
-- [x] **node.storage.db** 
+- [x] **node.storage.db** 13 bytes
 
 | padding| used | next_rel_id | next_prop_id | labels  |
 |-------|---------|-------------|--------------|---------|
 | 7 bits | 1 bit  | 32 bits     | 32 bits      | 32 bits | 
 
  
-- [x] **edge.storage.db**
+- [x] **edge.storage.db** 33 bytes
 
 | padding | used| first_node | second_node | first_prev_relation | first_next_relation | second_prev_relation | second_next_relation | next_property | label   |
 |-------|---------|------------|-------------|---------------------|---------------------|----------------------|----------------------|---------------|---------|
 | 7 bits | 1 bit  | 32 bits    | 32 bits     | 32 bits             | 32 bits             | 32 bits              | 32 bits              | 32 bits       | 32 bits |
 
-- [x] **label.storage.db**
+- [x] **label.storage.db** 34 bytes
 
 | padding | used  | bits_used | data     |
 |---------|-------|-----------|----------|
